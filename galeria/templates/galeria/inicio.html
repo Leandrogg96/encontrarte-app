@@ -1,0 +1,30 @@
+{% extends "galeria/base.html" %}
+
+{% block title %}Inicio | EncontrArte{% endblock %}
+
+{% block content %}
+<div id="carouselExposicion" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://via.placeholder.com/1600x800?text=Obra+1" class="d-block w-100" alt="Obra 1">
+      <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+        <h3>ENCONTRARTE 2025</h3>
+        <p>Exposición colectiva de arte contemporáneo</p>
+        <p><strong>Octubre 4 – Octubre 20</strong></p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://via.placeholder.com/1600x800?text=Obra+2" class="d-block w-100" alt="Obra 2">
+    </div>
+    <div class="carousel-item">
+      <img src="https://via.placeholder.com/1600x800?text=Obra+3" class="d-block w-100" alt="Obra 3">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExposicion" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExposicion" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+  </button>
+</div>
+{% endblock %}
